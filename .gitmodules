@@ -1,0 +1,3 @@
+[submodule ".cache/ycb_mujoco/ycb-tools"]
+	path = .cache/ycb_mujoco/ycb-tools
+	url = https://github.com/sea-bass/ycb-tools.git

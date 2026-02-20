@@ -1,0 +1,86 @@
+[
+  {
+    "object_id": "002_master_chef_can",
+    "name": "002_master_chef_can",
+    "visual_mesh": "data/ycb/processed/002_master_chef_can/visual.obj",
+    "collision_mesh": "data/ycb/processed/002_master_chef_can/collision.obj",
+    "scale": 1.0,
+    "mass_kg": 0.414,
+    "inertia_mode": "auto_from_geom",
+    "contact_class": "ycb_collision",
+    "pose_offset": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "status": "ready",
+    "source_mesh": "/Users/bentontameling/Dev/mink/models/ycb/002_master_chef_can/google_16k/textured.obj",
+    "bbox_extents_m": [
+      0.102529,
+      0.10237700000000001,
+      0.140177
+    ],
+    "implied_density_kg_m3": 392.59080585033263,
+    "notes": []
+  },
+  {
+    "object_id": "003_cracker_box",
+    "name": "003_cracker_box",
+    "visual_mesh": "data/ycb/processed/003_cracker_box/visual.obj",
+    "collision_mesh": "data/ycb/processed/003_cracker_box/collision.obj",
+    "scale": 1.0,
+    "mass_kg": 0.411,
+    "inertia_mode": "auto_from_geom",
+    "contact_class": "ycb_collision",
+    "pose_offset": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "status": "ready",
+    "source_mesh": "/Users/bentontameling/Dev/mink/models/ycb/003_cracker_box/google_16k/textured.obj",
+    "bbox_extents_m": [
+      0.0718,
+      0.16403600000000002,
+      0.213437
+    ],
+    "implied_density_kg_m3": 189.11441170846152,
+    "notes": []
+  },
+  {
+    "object_id": "004_sugar_box",
+    "name": "004_sugar_box",
+    "visual_mesh": "data/ycb/processed/004_sugar_box/visual.obj",
+    "collision_mesh": "data/ycb/processed/004_sugar_box/collision.obj",
+    "scale": 1.0,
+    "mass_kg": 0.514,
+    "inertia_mode": "auto_from_geom",
+    "contact_class": "ycb_collision",
+    "pose_offset": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "status": "ready",
+    "source_mesh": "/Users/bentontameling/Dev/mink/models/ycb/004_sugar_box/google_16k/textured.obj",
+    "bbox_extents_m": [
+      0.049496000000000005,
+      0.09416200000000001,
+      0.176015
+    ],
+    "implied_density_kg_m3": 805.7275877771733,
+    "notes": []
+  }
+]

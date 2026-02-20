@@ -1,0 +1,911 @@
+[
+  {
+    "object_id": "001_chips_can",
+    "resting_pass": true,
+    "settle_time_s": 1.271,
+    "max_penetration_m": 0.0014528191203861118,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "002_master_chef_can",
+    "resting_pass": true,
+    "settle_time_s": 0.839,
+    "max_penetration_m": 0.0008673493101429008,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "003_cracker_box",
+    "resting_pass": true,
+    "settle_time_s": 1.0230000000000001,
+    "max_penetration_m": 0.003054283748065434,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "004_sugar_box",
+    "resting_pass": true,
+    "settle_time_s": 0.962,
+    "max_penetration_m": 0.001065334487413111,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "005_tomato_soup_can",
+    "resting_pass": true,
+    "settle_time_s": 0.81,
+    "max_penetration_m": 0.0015021727938134347,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "006_mustard_bottle",
+    "resting_pass": true,
+    "settle_time_s": 1.5230000000000001,
+    "max_penetration_m": 0.0015991481348686942,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "007_tuna_fish_can",
+    "resting_pass": true,
+    "settle_time_s": 1.686,
+    "max_penetration_m": 0.0033624614091459677,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "008_pudding_box",
+    "resting_pass": true,
+    "settle_time_s": 1.364,
+    "max_penetration_m": 0.0018854386494636388,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "009_gelatin_box",
+    "resting_pass": true,
+    "settle_time_s": 2.2,
+    "max_penetration_m": 0.0038154040142580024,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "010_potted_meat_can",
+    "resting_pass": true,
+    "settle_time_s": 1.021,
+    "max_penetration_m": 0.0016802634550552933,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "011_banana",
+    "resting_pass": true,
+    "settle_time_s": 4.046,
+    "max_penetration_m": 0.0023434572688572908,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "012_strawberry",
+    "resting_pass": true,
+    "settle_time_s": 0.5720000000000001,
+    "max_penetration_m": 0.0017722166637407707,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "013_apple",
+    "resting_pass": true,
+    "settle_time_s": 2.308,
+    "max_penetration_m": 0.001722652540023864,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "014_lemon",
+    "resting_pass": true,
+    "settle_time_s": 0.5670000000000001,
+    "max_penetration_m": 0.0019896283111460918,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "015_peach",
+    "resting_pass": true,
+    "settle_time_s": 0.559,
+    "max_penetration_m": 0.0018482647035720744,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "016_pear",
+    "resting_pass": true,
+    "settle_time_s": 2.225,
+    "max_penetration_m": 0.001962940377530732,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "017_orange",
+    "resting_pass": true,
+    "settle_time_s": 0.553,
+    "max_penetration_m": 0.0016717948375126676,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "018_plum",
+    "resting_pass": true,
+    "settle_time_s": 0.5680000000000001,
+    "max_penetration_m": 0.0019369401651908175,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "019_pitcher_base",
+    "resting_pass": true,
+    "settle_time_s": 3.146,
+    "max_penetration_m": 0.011069370445133953,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "021_bleach_cleanser",
+    "resting_pass": true,
+    "settle_time_s": 1.332,
+    "max_penetration_m": 0.03116472494864099,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "022_windex_bottle",
+    "resting_pass": false,
+    "settle_time_s": 4.24,
+    "max_penetration_m": 0.04143187276908791,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 1/10 (10%) below 60%; trial 0: did not settle; trial 1: did not settle; trial 2: did not settle; trial 2: penetration 0.04143 m exceeds 0.00200 m; trial 3: penetration 0.02358 m exceeds 0.00200 m; trial 4: did not settle; trial 6: did not settle; trial 7: did not settle; trial 8: penetration 0.02294 m exceeds 0.00200 m; trial 9: did not settle"
+  },
+  {
+    "object_id": "023_wine_glass",
+    "resting_pass": false,
+    "settle_time_s": 2.004,
+    "max_penetration_m": 0.005019528251784835,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 2/10 (20%) below 60%; trial 0: penetration 0.00502 m exceeds 0.00200 m; trial 1: did not settle; trial 1: penetration 0.00287 m exceeds 0.00200 m; trial 2: penetration 0.00223 m exceeds 0.00200 m; trial 3: penetration 0.00220 m exceeds 0.00200 m; trial 6: penetration 0.00364 m exceeds 0.00200 m; trial 7: penetration 0.00395 m exceeds 0.00200 m; trial 8: penetration 0.00330 m exceeds 0.00200 m; trial 9: penetration 0.00339 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "024_bowl",
+    "resting_pass": true,
+    "settle_time_s": 3.0250000000000004,
+    "max_penetration_m": 0.001428392595411776,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "025_mug",
+    "resting_pass": true,
+    "settle_time_s": 1.384,
+    "max_penetration_m": 0.001707034757175839,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "026_sponge",
+    "resting_pass": true,
+    "settle_time_s": 4.66,
+    "max_penetration_m": 0.0025558810878223426,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "028_skillet_lid",
+    "resting_pass": false,
+    "settle_time_s": 2.152,
+    "max_penetration_m": 0.011117835332987241,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 4/10 (40%) below 60%; trial 1: did not settle; trial 2: did not settle; trial 5: penetration 0.00761 m exceeds 0.00200 m; trial 7: did not settle; trial 7: penetration 0.01112 m exceeds 0.00200 m; trial 8: did not settle; trial 9: penetration 0.00523 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "029_plate",
+    "resting_pass": false,
+    "settle_time_s": 2.739,
+    "max_penetration_m": 0.010302884853340202,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 2/10 (20%) below 60%; trial 0: penetration 0.00239 m exceeds 0.00200 m; trial 1: penetration 0.01030 m exceeds 0.00200 m; trial 3: penetration 0.00849 m exceeds 0.00200 m; trial 5: penetration 0.00521 m exceeds 0.00200 m; trial 6: penetration 0.01022 m exceeds 0.00200 m; trial 7: penetration 0.00460 m exceeds 0.00200 m; trial 8: penetration 0.00946 m exceeds 0.00200 m; trial 9: penetration 0.00482 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "030_fork",
+    "resting_pass": false,
+    "settle_time_s": 0.626,
+    "max_penetration_m": 0.002965291030456077,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 0: penetration 0.00263 m exceeds 0.00200 m; trial 1: did not settle; trial 6: did not settle; trial 7: did not settle; trial 9: penetration 0.00297 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "031_spoon",
+    "resting_pass": false,
+    "settle_time_s": 2.234,
+    "max_penetration_m": 0.0030185091855326855,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 3/10 (30%) below 60%; trial 1: penetration 0.00217 m exceeds 0.00200 m; trial 2: penetration 0.00302 m exceeds 0.00200 m; trial 3: did not settle; trial 4: penetration 0.00258 m exceeds 0.00200 m; trial 7: penetration 0.00289 m exceeds 0.00200 m; trial 8: did not settle; trial 9: did not settle"
+  },
+  {
+    "object_id": "032_knife",
+    "resting_pass": true,
+    "settle_time_s": 4.452,
+    "max_penetration_m": 0.0027425873610362056,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "033_spatula",
+    "resting_pass": false,
+    "settle_time_s": 1.748,
+    "max_penetration_m": 0.024806496169557074,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 1: penetration 0.00214 m exceeds 0.00200 m; trial 2: did not settle; trial 3: penetration 0.00362 m exceeds 0.00200 m; trial 5: penetration 0.02037 m exceeds 0.00200 m; trial 8: penetration 0.02481 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "035_power_drill",
+    "resting_pass": true,
+    "settle_time_s": 1.081,
+    "max_penetration_m": 0.000742226102239299,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "036_wood_block",
+    "resting_pass": true,
+    "settle_time_s": 0.843,
+    "max_penetration_m": 0.0011465528493837251,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (6/10 trials)"
+  },
+  {
+    "object_id": "037_scissors",
+    "resting_pass": true,
+    "settle_time_s": 3.084,
+    "max_penetration_m": 0.014956518173892763,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "038_padlock",
+    "resting_pass": false,
+    "settle_time_s": 0.628,
+    "max_penetration_m": 0.003473774411405367,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 0: penetration 0.00347 m exceeds 0.00200 m; trial 1: penetration 0.00312 m exceeds 0.00200 m; trial 2: penetration 0.00321 m exceeds 0.00200 m; trial 6: did not settle; trial 9: penetration 0.00231 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "039_key",
+    "resting_pass": false,
+    "settle_time_s": 1.342,
+    "max_penetration_m": 0.3798012994748951,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 2/10 (20%) below 60%; trial 0: speed spike 29.711; trial 0: did not settle; trial 0: penetration 0.20627 m exceeds 0.00200 m; trial 2: penetration 0.37980 m exceeds 0.00200 m; trial 3: speed spike 25.246; trial 3: did not settle; trial 3: penetration 0.25579 m exceeds 0.00200 m; trial 4: penetration 0.09038 m exceeds 0.00200 m; trial 6: speed spike 33.216; trial 6: did not settle; trial 7: speed spike 27.965; trial 7: did not settle; trial 8: penetration 0.01230 m exceeds 0.00200 m; trial 9: penetration 0.05114 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "040_large_marker",
+    "resting_pass": true,
+    "settle_time_s": 0.694,
+    "max_penetration_m": 0.003043188031096579,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (6/10 trials)"
+  },
+  {
+    "object_id": "041_small_marker",
+    "resting_pass": false,
+    "settle_time_s": 0.726,
+    "max_penetration_m": 0.0038548407017792996,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 2: penetration 0.00228 m exceeds 0.00200 m; trial 3: penetration 0.00385 m exceeds 0.00200 m; trial 7: penetration 0.00251 m exceeds 0.00200 m; trial 8: did not settle; trial 9: penetration 0.00211 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "042_adjustable_wrench",
+    "resting_pass": false,
+    "settle_time_s": 4.096,
+    "max_penetration_m": 0.017064515093153543,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 0: penetration 0.00231 m exceeds 0.00200 m; trial 1: did not settle; trial 2: did not settle; trial 2: penetration 0.01706 m exceeds 0.00200 m; trial 6: penetration 0.00346 m exceeds 0.00200 m; trial 8: did not settle; trial 8: penetration 0.01007 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "043_phillips_screwdriver",
+    "resting_pass": true,
+    "settle_time_s": 1.3860000000000001,
+    "max_penetration_m": 0.0015755633192710908,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "044_flat_screwdriver",
+    "resting_pass": true,
+    "settle_time_s": 1.717,
+    "max_penetration_m": 0.030785681959561925,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (6/10 trials)"
+  },
+  {
+    "object_id": "046_plastic_bolt",
+    "resting_pass": true,
+    "settle_time_s": 0.637,
+    "max_penetration_m": 0.0005728366021892639,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "047_plastic_nut",
+    "resting_pass": false,
+    "settle_time_s": null,
+    "max_penetration_m": 0.21290347692977765,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 0/10 (0%) below 60%; trial 0: penetration 0.00771 m exceeds 0.00200 m; trial 1: penetration 0.16841 m exceeds 0.00200 m; trial 2: penetration 0.11479 m exceeds 0.00200 m; trial 3: penetration 0.19684 m exceeds 0.00200 m; trial 4: penetration 0.00319 m exceeds 0.00200 m; trial 5: penetration 0.21290 m exceeds 0.00200 m; trial 6: penetration 0.13151 m exceeds 0.00200 m; trial 7: penetration 0.00866 m exceeds 0.00200 m; trial 8: penetration 0.08161 m exceeds 0.00200 m; trial 9: penetration 0.05510 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "048_hammer",
+    "resting_pass": false,
+    "settle_time_s": 0.5660000000000001,
+    "max_penetration_m": 0.0633977548950341,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 1/10 (10%) below 60%; trial 0: did not settle; trial 0: penetration 0.00293 m exceeds 0.00200 m; trial 1: did not settle; trial 1: penetration 0.01502 m exceeds 0.00200 m; trial 2: did not settle; trial 2: penetration 0.00208 m exceeds 0.00200 m; trial 3: did not settle; trial 4: did not settle; trial 5: penetration 0.01672 m exceeds 0.00200 m; trial 6: did not settle; trial 6: penetration 0.00244 m exceeds 0.00200 m; trial 7: did not settle; trial 9: penetration 0.06340 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "049_small_clamp",
+    "resting_pass": false,
+    "settle_time_s": 1.444,
+    "max_penetration_m": 0.004955156311400817,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 3/10 (30%) below 60%; trial 0: penetration 0.00496 m exceeds 0.00200 m; trial 2: penetration 0.00209 m exceeds 0.00200 m; trial 3: penetration 0.00439 m exceeds 0.00200 m; trial 4: did not settle; trial 6: did not settle; trial 7: penetration 0.00365 m exceeds 0.00200 m; trial 8: penetration 0.00393 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "050_medium_clamp",
+    "resting_pass": false,
+    "settle_time_s": 0.624,
+    "max_penetration_m": 0.003441852773783602,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 2: did not settle; trial 5: penetration 0.00208 m exceeds 0.00200 m; trial 7: did not settle; trial 8: penetration 0.00243 m exceeds 0.00200 m; trial 9: penetration 0.00344 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "051_large_clamp",
+    "resting_pass": true,
+    "settle_time_s": 1.815,
+    "max_penetration_m": 0.0012627376889074032,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "052_extra_large_clamp",
+    "resting_pass": true,
+    "settle_time_s": 1.682,
+    "max_penetration_m": 0.010068886942596195,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "053_mini_soccer_ball",
+    "resting_pass": true,
+    "settle_time_s": 1.3399999999999999,
+    "max_penetration_m": 0.0012348126156177253,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "054_softball",
+    "resting_pass": true,
+    "settle_time_s": 0.9710000000000001,
+    "max_penetration_m": 0.0016163265328243137,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "055_baseball",
+    "resting_pass": true,
+    "settle_time_s": 0.552,
+    "max_penetration_m": 0.0012574233365509335,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "056_tennis_ball",
+    "resting_pass": true,
+    "settle_time_s": 0.56,
+    "max_penetration_m": 0.0019387239350648136,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "057_racquetball",
+    "resting_pass": true,
+    "settle_time_s": 0.5660000000000001,
+    "max_penetration_m": 0.0019828885077511765,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "058_golf_ball",
+    "resting_pass": true,
+    "settle_time_s": 0.5750000000000001,
+    "max_penetration_m": 0.0016844064947571305,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "059_chain",
+    "resting_pass": false,
+    "settle_time_s": 1.028,
+    "max_penetration_m": 0.03641434787416066,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 0: did not settle; trial 0: penetration 0.03004 m exceeds 0.00200 m; trial 1: penetration 0.03112 m exceeds 0.00200 m; trial 2: did not settle; trial 3: did not settle; trial 3: penetration 0.03641 m exceeds 0.00200 m; trial 4: did not settle"
+  },
+  {
+    "object_id": "061_foam_brick",
+    "resting_pass": true,
+    "settle_time_s": 0.584,
+    "max_penetration_m": 0.0025330769719584187,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "062_dice",
+    "resting_pass": true,
+    "settle_time_s": 0.7020000000000001,
+    "max_penetration_m": 0.0,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "063_a_marbles",
+    "resting_pass": true,
+    "settle_time_s": 2.692,
+    "max_penetration_m": 0.0020753685213695805,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "063_b_marbles",
+    "resting_pass": true,
+    "settle_time_s": 0.578,
+    "max_penetration_m": 0.001530463500007042,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "063_c_marbles",
+    "resting_pass": true,
+    "settle_time_s": 0.632,
+    "max_penetration_m": 0.0006253778059767748,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "063_d_marbles",
+    "resting_pass": true,
+    "settle_time_s": 0.658,
+    "max_penetration_m": 0.0,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "063_f_marbles",
+    "resting_pass": true,
+    "settle_time_s": 0.634,
+    "max_penetration_m": 0.00041453060039528707,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_a_cups",
+    "resting_pass": true,
+    "settle_time_s": 0.593,
+    "max_penetration_m": 0.0014964515209702628,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_b_cups",
+    "resting_pass": true,
+    "settle_time_s": 0.573,
+    "max_penetration_m": 0.0019419533355840984,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_c_cups",
+    "resting_pass": true,
+    "settle_time_s": 0.573,
+    "max_penetration_m": 0.0013742223863322384,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_d_cups",
+    "resting_pass": true,
+    "settle_time_s": 0.592,
+    "max_penetration_m": 0.0018386977623114711,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_e_cups",
+    "resting_pass": true,
+    "settle_time_s": 0.5650000000000001,
+    "max_penetration_m": 0.0017777159404226486,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_f_cups",
+    "resting_pass": true,
+    "settle_time_s": 1.63,
+    "max_penetration_m": 0.001716596479418464,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_g_cups",
+    "resting_pass": true,
+    "settle_time_s": 0.779,
+    "max_penetration_m": 0.0011853384994312544,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_h_cups",
+    "resting_pass": true,
+    "settle_time_s": 1.019,
+    "max_penetration_m": 0.0011536707438969396,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "065_i_cups",
+    "resting_pass": true,
+    "settle_time_s": 0.55,
+    "max_penetration_m": 0.0017493264518778362,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (6/10 trials)"
+  },
+  {
+    "object_id": "065_j_cups",
+    "resting_pass": true,
+    "settle_time_s": 1.322,
+    "max_penetration_m": 0.0017448155795670647,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "070_a_colored_wood_blocks",
+    "resting_pass": true,
+    "settle_time_s": 1.307,
+    "max_penetration_m": 0.0,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "070_b_colored_wood_blocks",
+    "resting_pass": true,
+    "settle_time_s": 0.622,
+    "max_penetration_m": 0.0014730889616145805,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "071_nine_hole_peg_test",
+    "resting_pass": false,
+    "settle_time_s": 0.934,
+    "max_penetration_m": 0.0011662843022625519,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 3/10 (30%) below 60%; trial 1: did not settle; trial 2: did not settle; trial 3: did not settle; trial 4: did not settle; trial 5: did not settle; trial 6: did not settle; trial 9: did not settle"
+  },
+  {
+    "object_id": "072_a_toy_airplane",
+    "resting_pass": false,
+    "settle_time_s": 1.226,
+    "max_penetration_m": 0.034091165464453135,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 3/10 (30%) below 60%; trial 1: penetration 0.01481 m exceeds 0.00200 m; trial 2: penetration 0.01559 m exceeds 0.00200 m; trial 3: penetration 0.00428 m exceeds 0.00200 m; trial 4: penetration 0.02832 m exceeds 0.00200 m; trial 5: penetration 0.00689 m exceeds 0.00200 m; trial 7: penetration 0.01292 m exceeds 0.00200 m; trial 8: penetration 0.03409 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "072_b_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 1.278,
+    "max_penetration_m": 0.0012095468442166954,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "072_c_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 0.596,
+    "max_penetration_m": 0.0026925571802480022,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "072_d_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 0.609,
+    "max_penetration_m": 0.004002872375764577,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (6/10 trials)"
+  },
+  {
+    "object_id": "072_e_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 0.62,
+    "max_penetration_m": 0.0035453810928265765,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (6/10 trials)"
+  },
+  {
+    "object_id": "072_f_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 0.613,
+    "max_penetration_m": 0.00047167292973664815,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "072_g_toy_airplane",
+    "resting_pass": false,
+    "settle_time_s": null,
+    "max_penetration_m": 0.23661457639088876,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 0/10 (0%) below 60%; trial 0: speed spike 25.490; trial 0: did not settle; trial 1: penetration 0.13788 m exceeds 0.00200 m; trial 2: penetration 0.09942 m exceeds 0.00200 m; trial 3: penetration 0.05170 m exceeds 0.00200 m; trial 4: penetration 0.23661 m exceeds 0.00200 m; trial 5: penetration 0.00589 m exceeds 0.00200 m; trial 6: penetration 0.11049 m exceeds 0.00200 m; trial 7: penetration 0.12421 m exceeds 0.00200 m; trial 8: penetration 0.03163 m exceeds 0.00200 m; trial 9: penetration 0.00377 m exceeds 0.00200 m"
+  },
+  {
+    "object_id": "072_h_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 2.778,
+    "max_penetration_m": 0.004381582456574971,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (6/10 trials)"
+  },
+  {
+    "object_id": "072_i_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 0.615,
+    "max_penetration_m": 0.002478749831537997,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "072_j_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 0.577,
+    "max_penetration_m": 0.0030306999746690256,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "072_k_toy_airplane",
+    "resting_pass": true,
+    "settle_time_s": 1.984,
+    "max_penetration_m": 0.0018028722321732568,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "073_a_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.624,
+    "max_penetration_m": 0.003697404631877073,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "073_b_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.582,
+    "max_penetration_m": 0.002922159102657496,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "073_c_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.594,
+    "max_penetration_m": 0.0023322430300744476,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "073_d_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.592,
+    "max_penetration_m": 0.0029018886076171806,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "073_e_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 4.332,
+    "max_penetration_m": 0.003584564611711298,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "073_f_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.594,
+    "max_penetration_m": 0.0028880949740070043,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "073_g_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 1.416,
+    "max_penetration_m": 0.07863091969538832,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (7/10 trials)"
+  },
+  {
+    "object_id": "073_h_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 1.825,
+    "max_penetration_m": 0.002267393495587685,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (8/10 trials)"
+  },
+  {
+    "object_id": "073_i_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.5720000000000001,
+    "max_penetration_m": 0.0019052515028385314,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "073_j_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.5760000000000001,
+    "max_penetration_m": 0.0023032724928569413,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (9/10 trials)"
+  },
+  {
+    "object_id": "073_k_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.5750000000000001,
+    "max_penetration_m": 0.0014488694469995747,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "073_l_lego_duplo",
+    "resting_pass": true,
+    "settle_time_s": 0.59,
+    "max_penetration_m": 0.0019966832054505515,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "073_m_lego_duplo",
+    "resting_pass": false,
+    "settle_time_s": 1.6440000000000001,
+    "max_penetration_m": 0.0007672501534794068,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable-trial-rate 5/10 (50%) below 60%; trial 0: did not settle; trial 1: did not settle; trial 2: did not settle; trial 7: did not settle; trial 9: did not settle"
+  },
+  {
+    "object_id": "076_timer",
+    "resting_pass": true,
+    "settle_time_s": 2.362,
+    "max_penetration_m": 0.001652934132188151,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  },
+  {
+    "object_id": "077_rubiks_cube",
+    "resting_pass": true,
+    "settle_time_s": 1.5310000000000001,
+    "max_penetration_m": 0.0018800997672510922,
+    "nan_detected": false,
+    "grasp_pass": null,
+    "notes": "stable (10/10 trials)"
+  }
+]
